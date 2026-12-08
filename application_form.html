@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application form</title>
+</head>
+<body>
+    <center>
+        <h1>Infosys Company</h1>
+        <h2>Job Application Form</h2>
+        <p>Please fill this informations below </p>
+    </center>
+    <form>
+        <h3>Personal Details</h3>
+        <label>Full Name:</label>
+        <input type="text" name="full name" placeholder="Enter your name"required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <br><br>
+
+        <label>Email: </label>
+        <input type="email" name="email" placeholder="Enter Email">
+        <br><br>
+
+        <label>Phone Number: </label>
+        <input type="number" name ="phone number" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Position Applying for</label>
+        <select name="position" required>
+            <option value="">Choose any one option</option>
+        <option value="">Software Developer</option>
+        <option value="">Web Developer</option>
+        <option value="">Data Analyst</option>
+        <option value="">Prompt Engineering</option>
+        <option value="">AI Engineer</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
