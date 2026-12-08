@@ -85,7 +85,7 @@ Through this project, I learned:
 | `<script>` | Adds JavaScript functionality. |
 
 ### Input Types Used
-```
+
 | Input Type | Explanation |
 |---|---|
 | `text` | Accepts the applicant's name. |
@@ -96,7 +96,7 @@ Through this project, I learned:
 | `file` | Allows users to select and upload a PDF resume. |
 | `submit` | Submits the application form. |
 | `reset` | Clears the entered form details. |
-```
+
 
 ### Form Attributes Used
 
